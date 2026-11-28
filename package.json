@@ -1,0 +1,15 @@
+
+{
+  "name": "drishti-ai",
+  "version": "1.0.0",
+  "description": "A voice-first accessibility companion for understanding and navigating websites.",
+  "main": "app/server.js",
+  "scripts": {
+    "start": "node app/server.js",
+    "dev": "node --watch app/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
