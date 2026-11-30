@@ -261,6 +261,4 @@ The long-term vision is to help visually impaired users independently understand
 
 ---
 
-## License
 
-This project is currently intended for prototype demonstration and educational development.
